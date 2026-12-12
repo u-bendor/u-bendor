@@ -23,11 +23,11 @@ Settlement:   Crypto Native (USDC / USDT / ETH on Mainnet, Arbitrum, Base, Solan
 
 ### `0x02` // Featured Proof-of-Work
 
-#### 1. `evm-sniper-sentinel` — *On-Chain Event Monitor & Batch Executor*
+#### 1. [`evm-sniper-sentinel`](https://github.com/u-bendor/evm-sniper-sentinel) — *On-Chain Event Monitor & Batch Executor*
 * **Architecture:** Low-latency WebSocket event listener + Foundry batch execution contract + real-time telemetry UI.
 * **Highlights:** Sub-second RPC failover, deterministic nonce management, Telegram alert pipeline, and full Foundry gas snapshot suite.
 
-#### 2. `crypto-checkout-mvp` — *Self-Hosted Web3 Payment & Auth Gateway*
+#### 2. [`crypto-checkout-mvp`](https://github.com/u-bendor/crypto-checkout-mvp) — *Self-Hosted Web3 Payment & Auth Gateway*
 * **Architecture:** Passwordless EIP-4361 (SIWE) authentication + idempotent ERC-20 transfer indexer + webhook dispatcher.
 * **Highlights:** Zero third-party custody, configurable block-confirmation thresholds, single-command `docker-compose` deployment.
 
@@ -43,5 +43,4 @@ Settlement:   Crypto Native (USDC / USDT / ETH on Mainnet, Arbitrum, Base, Solan
 
 ### `0x04` // Secure Channels
 
-* **Telegram:** `@` *(Fastest response for scoped specs)*
 * **Email:** `ubendor@icloud.com`
